@@ -23,4 +23,12 @@ jobs:
 
     - name: executar Teste
       run: npm test
-   
+
+    - name: gerar relatorio allure  
+      run: npm run report:generate
+
+    - name: Publicar relatorio no Gh pages
+      uses: peaceiris/actions-gh-pages@v4
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./public 

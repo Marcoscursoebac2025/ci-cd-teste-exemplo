@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "npx cypress run --browser edge",
-    "report": "allure open"
+    "report": "npx allure serve",
+    "report:generate" : "npx allure generate"
   },
   "repository": {
     "type": "git",
