@@ -1,1 +1,0 @@
-{"id":"5583407ae8d9e92e665eda92cb56bba7","fullName":"cypress/e2e/2-advanced-examples/storage.cy.js#Local Storage / Session Storage cy.clearAllLocalStorage() - clear all data in localStorage for all origins","name":"cy.clearAllLocalStorage() - clear all data in localStorage for all origins","status":"passed","testResultsByEnv":{"default":"cf4ade3f8c1730b99cafe47223ce90b1"}}
